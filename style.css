@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #7fe0d8;
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.logo {
+  font-size: 28px;
+  color: #00ffcc;
+  letter-spacing: 2px;
+}
+.logo span {
+  color: #00aaff;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 25px;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #00ffcc;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  background: url('https://static1.srcdn.com/wordpress/wp-content/uploads/2019/12/The-Witcher-Netflix-Poster-Geralt-Ciri-Yennefer.jpg') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+  color: white;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.content {
+  position: relative;
+  max-width: 550px;
+  z-index: 1;
+}
+
+.content h2 {
+  font-size: 50px;
+  color: #00ffcc;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.content p {
+  margin: 10px 0;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  background-color: #00aaff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-right: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+button:hover {
+  background-color: #00ffcc;
+}
+
+/* GALLERY */
+.gallery {
+  padding: 40px 80px;
+  background: #121212;
+}
+
+.gallery h3 {
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+.movies {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.movies img {
+  width: 150px;
+  height: 220px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.movies img:hover {
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a0a0a;
+  color: #777;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00aaff;
+  }
+  to {
+    text-shadow: 0 0 20px #00ffcc, 0 0 30px #00aaff;
+  }
+}
